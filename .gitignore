@@ -1,0 +1,5 @@
+.env
+wifi.txt
+token.txt
+*.log
+__pycache__/
